@@ -1,0 +1,5 @@
+{
+  "name": "FuckSweeper",
+  "description": "A classic minesweeper game with a twist. You have 20 seconds to find all the safe cells. Instead of mines, you'll find something else. Don't click it, or you'll die.",
+  "requestFramePermissions": []
+}
